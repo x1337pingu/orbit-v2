@@ -1,0 +1,124 @@
+{
+  "description": "Structured index of all Astro.fun research. Loaded by orchestrator for Phase 0.",
+  "base_path": "/home/agent/Claude/Astro.fun",
+
+  "studies": {
+    "kelly_criterion": {
+      "title": "Kelly Criterion V4.0 Implementation",
+      "path": "docs/technical/kelly-criterion-implementation.html",
+      "status": "STABLE",
+      "domain": "contracts",
+      "key_params": { "maxIndividualProfitBP": 200, "maxCollectiveProfitBP": 250, "houseEdgeDivisor": 33 }
+    },
+    "bankroll_lp": {
+      "title": "Bankroll LP V2 Architecture",
+      "path": "docs/technical/bankroll-architecture-final.html",
+      "status": "RESEARCH",
+      "domain": "contracts",
+      "warning": "Requires team validation before implementation"
+    },
+    "xp_v2": {
+      "title": "XP/VIP System V2 Study",
+      "path": "docs/technical/xp-system-v2-study.html",
+      "status": "VALIDATED",
+      "domain": "gamification",
+      "supersedes": "research/gamification/vip-loyalty-systems-research.html",
+      "key_params": { "tiers": 6, "rakeback": "3%/5%/7%/10%/12%/15%" }
+    },
+    "side_bets": {
+      "title": "Side-Bet Ecosystem Study + Implementation Guide",
+      "path": "docs/technical/side-bet-ecosystem-study.html",
+      "implementation": "docs/technical/side-bet-implementation-guide.html",
+      "simulation": "research/simulations/side-bet-simulation.py",
+      "status": "RESEARCH_COMPLETE",
+      "domain": "gamification"
+    },
+    "jackpot_unified": {
+      "title": "Progressive Jackpot Mechanics",
+      "path": "research/gamification/progressive-jackpot-mechanics-research.md",
+      "simulation": "research/simulations/jackpot-unified-simulation.py",
+      "status": "VALIDATED",
+      "domain": "gamification",
+      "key_params": { "tiers": 4, "allocations": "0.25%/0.30%/0.25%/0.20%" }
+    },
+    "jackpot_fairness": {
+      "title": "Jackpot Fairness & Bet Weighting",
+      "path": "research/gamification/jackpot-fairness-bet-weighting-research.md",
+      "status": "EXPLORATORY",
+      "domain": "gamification"
+    },
+    "insurance": {
+      "title": "Crash Insurance Models",
+      "path": "research/insurance-models/insurance-models-study.html",
+      "status": "RESEARCH",
+      "domain": "gamification",
+      "warning": "May never be implemented"
+    },
+    "security_audit": {
+      "title": "Security & Audit Research (5 parts)",
+      "path": "research/security-audit-research/",
+      "status": "COMPLETE",
+      "domain": "security"
+    },
+    "blockchain_selection": {
+      "title": "Blockchain Selection Analysis",
+      "path": "research/blockchain-analysis/blockchain-selection-analysis.html",
+      "status": "COMPLETE",
+      "domain": "infrastructure",
+      "decision": "Base confirmed"
+    },
+    "chain_agnostic": {
+      "title": "Chain-Agnostic Architecture",
+      "path": "research/blockchain-analysis/chain-agnostic-architecture-study.html",
+      "status": "COMPLETE",
+      "domain": "infrastructure"
+    },
+    "market_data": {
+      "title": "Crypto Casino Market 2024-2025",
+      "path": "research/market-data/crypto-casino-market-2024-2025.html",
+      "status": "COMPLETE",
+      "domain": "strategy"
+    },
+    "player_psychology": {
+      "title": "Player Psychology in Crash Games",
+      "path": "research/behavioral-data/player-psychology-crash-games.html",
+      "status": "COMPLETE",
+      "domain": "gamification"
+    },
+    "launch_strategy": {
+      "title": "Astro.fun Base Launch Strategy",
+      "path": "strategy/launch/astro-fun-base-launch-study.html",
+      "status": "COMPLETE",
+      "domain": "strategy"
+    },
+    "gambling_licenses": {
+      "title": "Gambling Licenses Overview",
+      "path": "legal/jurisdictions/gambling-licenses-overview.html",
+      "status": "COMPLETE",
+      "domain": "legal"
+    },
+    "provably_fair": {
+      "title": "Provably Fair Trust Building",
+      "path": "research/case-studies/provably-fair-trust-building.md",
+      "status": "COMPLETE",
+      "domain": "contracts"
+    },
+    "rollspace_analysis": {
+      "title": "Rollspace Competitor Analysis",
+      "path": "research/competitor-analysis/rollspace-analysis.md",
+      "status": "COMPLETE",
+      "domain": "strategy"
+    }
+  },
+
+  "superseded": {
+    "vip_loyalty_v1": {
+      "path": "research/gamification/vip-loyalty-systems-research.html",
+      "superseded_by": "xp_v2",
+      "reason": "XP V2 Study provides updated tier structure and rakeback rates"
+    },
+    "side_bet_jackpot_section": {
+      "note": "Jackpot section of side-bet-ecosystem-study superseded by unified jackpot model"
+    }
+  }
+}

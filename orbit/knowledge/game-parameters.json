@@ -1,0 +1,58 @@
+{
+  "description": "Locked game parameters. Source of truth for the Guardian's verification.",
+
+  "kelly_criterion": {
+    "version": "V4.0",
+    "maxIndividualProfitBP": 200,
+    "maxCollectiveProfitBP": 250,
+    "houseEdgeDivisor": 33,
+    "houseEdgePercent": "3.0%",
+    "formula": "forcedMultiplier = (bankroll * maxIndividualProfitBP / 10000 / betAmount) + 1.00x"
+  },
+
+  "house_edge_progression": [
+    { "tier": "Launch", "divisor": 33, "edge": "3.0%", "volume": null, "bankroll": null },
+    { "tier": "Step 1", "divisor": 40, "edge": "2.5%", "volume": "50 ETH/day", "bankroll": "200 ETH" },
+    { "tier": "Step 2", "divisor": 50, "edge": "2.0%", "volume": "150 ETH/day", "bankroll": "500 ETH" },
+    { "tier": "Step 3", "divisor": 67, "edge": "1.5%", "volume": "400 ETH/day", "bankroll": "1000 ETH" },
+    { "tier": "Step 4", "divisor": 80, "edge": "1.25%", "volume": "700 ETH/day", "bankroll": "2000 ETH" },
+    { "tier": "Step 5", "divisor": 100, "edge": "1.0%", "volume": "1000 ETH/day", "bankroll": "3000 ETH" }
+  ],
+
+  "xp_vip_tiers": {
+    "source": "XP V2 Study (VALIDATED)",
+    "tiers": [
+      { "name": "Rookie", "rakeback": "3%" },
+      { "name": "Cadet", "rakeback": "5%" },
+      { "name": "Pilot", "rakeback": "7%" },
+      { "name": "Captain", "rakeback": "10%" },
+      { "name": "Commander", "rakeback": "12%" },
+      { "name": "Admiral", "rakeback": "15%" }
+    ]
+  },
+
+  "jackpot": {
+    "source": "Progressive Jackpot Mechanics (VALIDATED)",
+    "tiers": [
+      { "name": "Mini", "allocation": "0.25%" },
+      { "name": "Minor", "allocation": "0.30%" },
+      { "name": "Major", "allocation": "0.25%" },
+      { "name": "Grand", "allocation": "0.20%" }
+    ]
+  },
+
+  "game_loop_states": [
+    "IDLE", "COMMITTING", "BETTING", "PLAYING", "CRASHED", "FINALIZING", "COOLDOWN"
+  ],
+
+  "websocket_events": {
+    "game": ["ROUND_STARTED", "BETTING_DEADLINE_SET", "BETTING_CLOSED", "ANIMATION_STARTED", "MULTIPLIER_TICK", "CRASHED", "ROUND_FINALIZED"],
+    "player": ["BET_PLACED", "BET_CASHED_OUT", "PLAYER_JOINED", "XP_GAINED", "LEVEL_UP"],
+    "chat": ["CHAT_MESSAGE"]
+  },
+
+  "network": {
+    "current": "Unichain Testnet (1301)",
+    "target": "Base (mainnet)"
+  }
+}

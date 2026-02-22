@@ -1,0 +1,40 @@
+{
+  "name": "orbit-v2",
+  "version": "2.0.0",
+  "description": "Orbit v2 — Lean Web3 casino toolkit for Claude Code. Research-driven, context-first.",
+  "author": "x1337pingu",
+
+  "rules": [
+    { "file": "10-orbit-identity.md", "description": "Identity, principles, research status protocol" },
+    { "file": "11-safety.md", "description": "Smart contract safety, Kelly formula" },
+    { "file": "12-conventions.md", "description": "Monorepo, Solidity, TypeScript conventions" },
+    { "file": "13-verification.md", "description": "Multi-layer verification rules" },
+    { "file": "14-commands-ref.md", "description": "Command and agent quick reference" }
+  ],
+
+  "skills": [
+    { "name": "orbit", "description": "Feature workflow: research → design → build → QA" },
+    { "name": "audit", "description": "Smart contract security audit" },
+    { "name": "verify", "description": "Quick Web3 verification" },
+    { "name": "research", "description": "Consult research knowledge base" },
+    { "name": "simulate", "description": "Monte Carlo simulations" },
+    { "name": "deploy", "description": "Contract deployment workflow" },
+    { "name": "qa", "description": "Full QA suite" }
+  ],
+
+  "agents": [
+    { "name": "orbit-orchestrator", "model": "opus", "description": "Research-driven orchestrator" },
+    { "name": "contract-specialist", "model": "sonnet", "description": "Solidity & Foundry" },
+    { "name": "fullstack-builder", "model": "sonnet", "description": "Hono + Next.js + Prisma" },
+    { "name": "game-analyst", "model": "sonnet", "description": "Kelly, economics, gamification" },
+    { "name": "guardian", "model": "opus", "description": "Quality gate, veto power" }
+  ],
+
+  "architecture": {
+    "tier1_always_on": "5 rules (~2000 tokens total)",
+    "tier2_on_demand": "7 skills (loaded when invoked)",
+    "tier3_deep_reference": "knowledge base + memory + research library",
+    "previous_version": "Orbit v1 — 18 agents, 13 commands, 188KB total",
+    "current_footprint": "~53KB total (72% reduction)"
+  }
+}

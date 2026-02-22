@@ -1,0 +1,70 @@
+{
+  "project": {
+    "name": "Astro.fun",
+    "description": "Modern Bustabit for Ethereum — Provably Fair Crash Casino",
+    "repo": "github.com/yann-cy/bustabit",
+    "root": "/home/agent/Claude/Astro.fun",
+    "codebase": "/home/agent/Claude/Astro.fun/bustabit"
+  },
+
+  "stack": {
+    "contracts": {
+      "language": "Solidity 0.8.24",
+      "framework": "Foundry",
+      "path": "packages/contracts/",
+      "test_command": "forge test",
+      "build_command": "forge build"
+    },
+    "api": {
+      "language": "TypeScript",
+      "framework": "Hono 4.x",
+      "path": "apps/api/",
+      "dependencies": ["PostgreSQL", "Redis", "BullMQ"]
+    },
+    "web": {
+      "language": "TypeScript",
+      "framework": "Next.js 16",
+      "ui": "React 19 + shadcn/ui + Tailwind CSS 4",
+      "state": "Zustand 5 + TanStack Query",
+      "web3": "wagmi 3 + Viem + Privy",
+      "path": "apps/web/",
+      "build_command": "pnpm build"
+    },
+    "db": {
+      "orm": "Prisma",
+      "database": "PostgreSQL",
+      "path": "packages/db/",
+      "migrate_command": "pnpm db:migrate"
+    }
+  },
+
+  "network": {
+    "current": "Unichain Testnet (1301)",
+    "target": "Base (mainnet)"
+  },
+
+  "dev_commands": {
+    "install": "pnpm install",
+    "dev": "pnpm dev",
+    "build": "pnpm build",
+    "contracts_test": "cd packages/contracts && forge test",
+    "contracts_coverage": "cd packages/contracts && forge coverage",
+    "db_studio": "pnpm db:studio"
+  },
+
+  "feature_readiness": {
+    "crash_game_core": { "status": "IMPLEMENTED", "description": "Core crash game with Kelly V4.0" },
+    "kelly_v4": { "status": "IMPLEMENTED", "description": "Kelly Criterion risk management" },
+    "provably_fair": { "status": "IMPLEMENTED", "description": "Hash chain provably fair" },
+    "chat_system": { "status": "IMPLEMENTED", "description": "In-game chat with rooms" },
+    "leaderboard": { "status": "IMPLEMENTED", "description": "Multi-category leaderboards" },
+    "xp_v2": { "status": "VALIDATED", "description": "XP/VIP 6 tiers, 3-15% rakeback" },
+    "jackpot_unified": { "status": "VALIDATED", "description": "4-tier progressive jackpot" },
+    "side_bets": { "status": "RESEARCH_COMPLETE", "description": "6 side-bet types" },
+    "bankroll_lp": { "status": "RESEARCH", "description": "ERC-4626 vault LP model" },
+    "insurance": { "status": "RESEARCH", "description": "Crash insurance" },
+    "referral": { "status": "EXPLORATORY", "description": "Referral/affiliate system" },
+    "risk_score": { "status": "EXPLORATORY", "description": "Player risk score for jackpot" },
+    "house_edge_progressive": { "status": "EXPLORATORY", "description": "Volume-based house edge reduction" }
+  }
+}
